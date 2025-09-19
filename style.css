@@ -1,0 +1,62 @@
+.logo {
+    display: flex; 
+    align-items: center; 
+    margin: 20px;
+}
+.logo img {
+    height: 40px; 
+    margin-right: 12px;
+}
+.logo span{
+    font-size: 1.5em; 
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#title {
+    text-align: center;
+    font-size: 5rem; 
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+#tagline {
+    text-align: center;
+    font-size: 2em; 
+    font-weight: normal;
+    font-family: 'Arial', sans-serif;
+    color: #555;
+}
+/* Add to style.css */
+.box-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.box {
+    background: #f9f9f9;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.box img {
+    width: 160px;
+    height: 160px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.box h3 {
+    margin: 10px 0 6px 0;
+    font-size: 1.2em;
+}
+
+.box p {
+    font-size: 1em;
+    color: #555;
+}
